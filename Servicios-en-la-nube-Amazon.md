@@ -1,1 +1,1 @@
-Welcome to the talle02-dani117m wiki!
+Amazon web servicies también llamada AWS, es la plataforma de servicios en la nube que lanzo la compañía estadounidense de comercio eléctrico desde el 2006 ofrece servicios de infraestructuras de tecnologías de la información para empresas internacionales 
