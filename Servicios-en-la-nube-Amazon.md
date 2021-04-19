@@ -1,3 +1,5 @@
 Amazon web servicies también llamada AWS, es la plataforma de servicios en la nube que lanzo la compañía estadounidense de comercio eléctrico desde el 2006 ofrece servicios de infraestructuras de tecnologías de la información para empresas internacionales.
 
 ![](https://github.com/PlataformasWeb-P-AA2021/talle02-dani117m/blob/main/amazon1.jpg)
+
+A medida que crecían de manera exponencial las ventas online a través de Amazon, también lo hacían sus necesidades de infraestructura. Para hacer frente a la gigantesca demanda de las compras navideñas, la compañía de comercio electrónico se hizo con una inmensa cantidad de servidores. Pero no tardaron en darse cuenta de un problema: el resto del año esa inmensa capacidad de computación y de almacenamiento les sobraba. De este modo, en 2006, con todo el conocimiento y la práctica adquirida en la gestión de sus servidores, decidió comercializar espacio en sus servidores. Y lo que hasta entonces era un concepto prácticamente desconocido fuera del mundo informático, el denominado Cloud Computing.
