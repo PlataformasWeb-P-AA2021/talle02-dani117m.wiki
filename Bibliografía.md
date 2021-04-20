@@ -1,3 +1,5 @@
+Toda la información utilizada se encuentra en los diferentes sitio web: 
+
 Google Cloud. (2021). Google Cloud. https://cloud.google.com/
 
 Acerca de los servicios de Google Cloud.  Descripción general. (2021). Google Cloud. https://cloud.google.com/docs/overview/cloud-platform-services?hl=es
